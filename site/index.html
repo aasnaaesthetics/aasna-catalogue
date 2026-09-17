@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aasna — For every aesthetic girl</title>
+    <meta
+      name="description"
+      content="Aasna is online aesthetic clothing for women. Browse the catalogue and enquire to order."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/brand/mark.png" />
+  </head>
+  <body data-page="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <img class="brand-mark" src="assets/brand/mark-dark.png" alt="" />
+          <img class="brand-wordmark" src="assets/brand/wordmark-dark.png" alt="Aasna" />
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          Menu
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li>
+            <a class="nav-cta" data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="assets/products/corset/1.png"
+          >
+            <source src="assets/products/corset/hero.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="hero-content">
+          <div class="hero-brand">
+            <img class="hero-mark" src="assets/brand/mark.png" alt="" />
+            <img class="hero-wordmark" src="assets/brand/wordmark.png" alt="Aasna" />
+          </div>
+          <h1>Online aesthetic clothing for women</h1>
+          <p>Browse the catalogue, then enquire to order.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="shop.html">View collection</a>
+            <a class="btn btn-ghost" data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Featured</span>
+            <h2>Pieces from the collection</h2>
+            <p>A living catalogue — tap a piece for details, then enquire to order. No checkout, no payment online.</p>
+          </div>
+          <a class="btn btn-outline" href="shop.html">All pieces</a>
+        </div>
+        <div class="product-grid" id="featured-grid"></div>
+      </section>
+
+      <section class="statement">
+        <p>For every aesthetic girl, the perfect dress does exist.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">
+            <img class="footer-mark" src="assets/brand/mark.png" alt="" />
+            <img class="footer-wordmark" src="assets/brand/wordmark.png" alt="Aasna" />
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a data-instagram href="https://www.instagram.com/aasna_aesthetics/">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Order</h3>
+          <ul>
+            <li><a data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire on Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> Aasna. Catalogue only — payments offline.</div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+node_modules/
+package-lock.json
+.netlify/
+api-get-site.json
+get-site.js
+configure-hosting.js
+check-domain.js
+add-www.js
+*.err

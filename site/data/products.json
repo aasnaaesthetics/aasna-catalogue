@@ -1,0 +1,100 @@
+[
+  {
+    "id": "jaipuri-archway-set",
+    "name": "Jaipuri Archway Set",
+    "category": "sets",
+    "price": null,
+    "status": "available",
+    "featured": true,
+    "short": "Printed tunic paired with a tiered white skirt — made for sunlit courtyards.",
+    "description": "A soft printed tunic with three-quarter sleeves, styled with a voluminous tiered white skirt. Easy, breezy, and built for everyday aesthetic moments.",
+    "fabric": "Cotton blend",
+    "images": [
+      "assets/products/jaipuri/1.jpeg",
+      "assets/products/jaipuri/3.jpeg",
+      "assets/products/jaipuri/5.jpeg",
+      "assets/products/jaipuri/4.jpeg"
+    ]
+  },
+  {
+    "id": "bhupi-half-saree",
+    "name": "Bhupi Half-Saree",
+    "category": "dresses",
+    "price": null,
+    "status": "available",
+    "featured": true,
+    "short": "Grey and magenta drapes with antique gold borders — heritage, reimagined.",
+    "description": "A contemporary half-saree silhouette with a grey blouse and skirt, magenta drape, and rich gold borders. Styled for festive evenings and heirloom photographs.",
+    "fabric": "Woven blend with metallic border",
+    "images": [
+      "assets/products/bhupi/1.png",
+      "assets/products/bhupi/2.png",
+      "assets/products/bhupi/3.jpeg",
+      "assets/products/bhupi/collage.jpeg"
+    ]
+  },
+  {
+    "id": "the-corset",
+    "name": "The Corset Dress",
+    "category": "dresses",
+    "price": null,
+    "status": "available",
+    "featured": true,
+    "short": "Structured bodice, flared skirt — designed with care for your loved ones.",
+    "description": "A fitted corset-inspired bodice with bow-tie straps and a softly flared midi skirt. Floral print on deep teal, made to feel special without trying too hard.",
+    "fabric": "Printed woven fabric",
+    "images": [
+      "assets/products/corset/1.png",
+      "assets/products/corset/2.png",
+      "assets/products/corset/3.png",
+      "assets/products/corset/post.png"
+    ]
+  },
+  {
+    "id": "palm-cotton-midi",
+    "name": "Palm Cotton Midi",
+    "category": "dresses",
+    "price": null,
+    "status": "available",
+    "featured": true,
+    "short": "Cream cotton midi with charcoal palm print and roomy patch pockets.",
+    "description": "A sleeveless cream midi with a gathered skirt, front patch pockets, and an artisanal palm-tree print along the hem. Soft, wearable, and distinctly Aasna.",
+    "fabric": "Cotton",
+    "images": [
+      "assets/products/palm/1.png",
+      "assets/products/palm/2.png",
+      "assets/products/palm/3.png"
+    ]
+  },
+  {
+    "id": "yellow-batik-peplum",
+    "name": "Yellow Batik Peplum Top",
+    "category": "tops",
+    "price": null,
+    "status": "available",
+    "featured": false,
+    "short": "Tie-strap peplum top in a sunny botanical print.",
+    "description": "Sleeveless V-neck camisole with adjustable bow straps and a peplum flare. Cream base with yellow botanical and animal motifs — pair with denim or a long skirt.",
+    "fabric": "Printed cotton",
+    "images": [
+      "assets/products/yellow/1.jpeg",
+      "assets/products/yellow/2.jpeg",
+      "assets/products/yellow/3.png"
+    ]
+  },
+  {
+    "id": "black-evening-top",
+    "name": "Black Evening Top",
+    "category": "tops",
+    "price": null,
+    "status": "available",
+    "featured": false,
+    "short": "Dark, clean lines for night-out layering.",
+    "description": "A refined black top with a modern silhouette — an easy piece to dress up with jewellery or keep minimal with jeans.",
+    "fabric": "Soft woven",
+    "images": [
+      "assets/products/black/1.png",
+      "assets/products/black/2.png"
+    ]
+  }
+]

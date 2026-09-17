@@ -1,0 +1,45 @@
+# Dependencies / tooling
+node_modules/
+.npm/
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Local deploy artifacts & Netlify CLI leftovers
+aasna-site-deploy.zip
+*.zip
+dist/
+.netlify/
+**/netlify-site*.json
+**/api-get-site.json
+netlify-site.json
+netlify-site.err
+netlify-site-summary.json
+
+# Large raw working folders (curated copies live under site/assets)
+Bhupi Dress/
+Carausel/
+Corset/
+
+# Master: keep brand PNGs, skip Word docs
+Master/*.docx
+
+# Root-level raw product dumps
+/*.png
+/*.jpeg
+/*.jpg
+/*.webp
+/*.avif
+/*.mp4

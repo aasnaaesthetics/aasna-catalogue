@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — Aasna</title>
+    <meta name="description" content="About Aasna — online aesthetic clothing for women." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="icon" href="assets/brand/mark.png" />
+  </head>
+  <body data-page="about">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="brand" href="index.html">
+          <img class="brand-mark" src="assets/brand/mark-dark.png" alt="" />
+          <img class="brand-wordmark" src="assets/brand/wordmark-dark.png" alt="Aasna" />
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          Menu
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li>
+            <a class="nav-cta" data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="page-hero">
+        <span class="eyebrow">Our story</span>
+        <h1>About Aasna</h1>
+      </div>
+
+      <section class="section">
+        <div class="about-grid">
+          <div class="about-copy">
+            <h2>For every aesthetic girl</h2>
+            <p id="about-bio">
+              Online aesthetic clothing for women. For every aesthetic girl, the perfect dress does exist.
+            </p>
+            <p>
+              This site is a living catalogue of Aasna pieces — browse looks, check details, and enquire to
+              order. We keep checkout offline so every order stays personal.
+            </p>
+            <div class="pdp-actions">
+              <a class="btn btn-solid" href="shop.html">Browse the shop</a>
+              <a class="btn btn-outline" data-enquire href="https://www.instagram.com/aasna_aesthetics/"
+                >Message on Instagram</a
+              >
+            </div>
+          </div>
+          <div class="about-visual reveal">
+            <img src="assets/products/bhupi/collage.jpeg" alt="Aasna Bhupi half-saree lookbook collage" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">
+            <img class="footer-mark" src="assets/brand/mark.png" alt="" />
+            <img class="footer-wordmark" src="assets/brand/wordmark.png" alt="Aasna" />
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a data-instagram href="https://www.instagram.com/aasna_aesthetics/">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Order</h3>
+          <ul>
+            <li><a data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire on Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© <span id="year"></span> Aasna. Catalogue only — payments offline.</div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
