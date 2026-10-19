@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Aasna — Coming soon</title>
-    <meta name="description" content="Aasna is coming soon. Designed to be noticed, made to be remembered." />
+    <title>Aasna — Our new website launches soon</title>
+    <meta name="description" content="Our new website launches soon. Soon, you can explore, fall in love, and shop your favourites, all in one place." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -27,9 +27,146 @@
       .bg {
         position: fixed;
         inset: 0;
-        background:
-          linear-gradient(90deg, rgba(247, 241, 236, 0.78) 0%, rgba(247, 241, 236, 0.42) 34%, rgba(247, 241, 236, 0.08) 58%, transparent 72%),
-          url("assets/hero.jpg") center right / cover no-repeat;
+        overflow: hidden;
+      }
+      .bg::before {
+        content: "";
+        position: absolute;
+        inset: -6%;
+        background: url("assets/hero.jpg") center right / cover no-repeat;
+        animation: drift 26s ease-in-out infinite alternate;
+      }
+      .bg::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, rgba(247, 241, 236, 0.78) 0%, rgba(247, 241, 236, 0.42) 34%, rgba(247, 241, 236, 0.08) 58%, transparent 72%);
+      }
+      @keyframes drift {
+        from { transform: scale(1.05); }
+        to { transform: scale(1.28) translate3d(-2.2%, -1.4%, 0); }
+      }
+      .lockup,
+      .announce p,
+      h1,
+      .lede,
+      a.insta {
+        opacity: 0;
+      }
+      .announce-rule {
+        transform: scaleY(0);
+        transform-origin: top;
+      }
+      body.is-open .lockup,
+      body.is-open .announce p,
+      body.is-open h1,
+      body.is-open .lede,
+      body.is-open a.insta {
+        animation: rise 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      body.is-open .lockup { animation-delay: 0.35s; }
+      body.is-open .announce p { animation-delay: 0.58s; }
+      body.is-open h1 { animation-delay: 0.82s; }
+      body.is-open .lede { animation-delay: 1.05s; }
+      body.is-open a.insta { animation-delay: 1.25s; animation-name: fade; }
+      body.is-open .announce-rule {
+        animation: draw 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.62s both;
+      }
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(16px); }
+        to { opacity: 1; transform: none; }
+      }
+      @keyframes draw {
+        from { transform: scaleY(0); }
+        to { transform: scaleY(1); }
+      }
+      @keyframes fade {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .veil {
+        position: fixed;
+        inset: 0;
+        z-index: 5;
+        overflow: hidden;
+        background: #f4efe8;
+        transition: opacity 1.5s ease 0.55s;
+      }
+      .veil::before {
+        content: "";
+        position: absolute;
+        inset: -12%;
+        background: url("assets/cloth.jpg") center / cover no-repeat;
+        animation: cloth-zoom 7s ease-in-out infinite alternate;
+      }
+      @keyframes cloth-zoom {
+        from { transform: scale(1); }
+        to { transform: scale(1.45); }
+      }
+      body.is-open .veil::before {
+        animation: cloth-punch 1.5s ease forwards;
+      }
+      @keyframes cloth-punch {
+        to { transform: scale(1.85); }
+      }
+      .unwrap {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1.75rem;
+        border: 0;
+        padding: 0;
+        background: transparent;
+        cursor: pointer;
+        color: var(--wine);
+      }
+      .enter-lockup {
+        width: min(196px, 48vw);
+        height: auto;
+        transition: transform 1.15s cubic-bezier(0.7, 0, 0.18, 1);
+      }
+      .enter-word {
+        display: inline-block;
+        padding: 0.55rem 1.7rem 0.62rem;
+        border: 1px solid rgba(87, 45, 50, 0.55);
+        border-radius: 0.7rem;
+        background: rgba(247, 241, 234, 0.42);
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-style: italic;
+        font-weight: 500;
+        font-size: clamp(1.55rem, 2.8vw, 2rem);
+        letter-spacing: 0.24em;
+        line-height: 1;
+        transition: opacity 0.35s ease;
+      }
+      body.is-open .enter-lockup { transform: translateY(-115vh); }
+      body.is-open .enter-word { opacity: 0; }
+      body.is-open .veil { opacity: 0; pointer-events: none; }
+      .sound {
+        position: fixed;
+        right: clamp(1rem, 3vw, 1.6rem);
+        bottom: clamp(1rem, 3vw, 1.6rem);
+        z-index: 4;
+        opacity: 0;
+        pointer-events: none;
+        padding: 0.45rem 0.85rem;
+        border: 1px solid rgba(87, 45, 50, 0.45);
+        border-radius: 0.7rem;
+        background: rgba(247, 241, 234, 0.72);
+        color: var(--wine);
+        font-family: Figtree, system-ui, sans-serif;
+        font-size: 0.72rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+      body.is-open .sound {
+        opacity: 1;
+        pointer-events: auto;
+        transition: opacity 0.6s ease 1.3s;
       }
       main {
         position: relative;
@@ -37,59 +174,182 @@
         min-height: 100vh;
         display: flex;
         align-items: center;
-        padding: clamp(2.5rem, 8vh, 5rem) clamp(1.4rem, 7vw, 6.5rem);
+        padding: clamp(3rem, 10vh, 6rem) clamp(2.2rem, 8vw, 7.5rem);
+      }
+      .copy {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .brand-row {
+        display: flex;
+        align-items: flex-end;
+        gap: clamp(1.35rem, 2.6vw, 2rem);
+        margin-bottom: clamp(2.6rem, 6vh, 3.75rem);
       }
       .lockup {
         display: block;
-        height: clamp(72px, 12vw, 108px);
-        width: auto;
-        margin-bottom: 1.4rem;
+        width: clamp(174px, 20vw, 210px);
+        height: auto;
+        flex-shrink: 0;
       }
-      h1 {
+      .announce {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 1.15rem;
+        margin: 0 0 1.35rem;
+      }
+      .announce-rule {
+        width: 1px;
+        height: 12rem;
+        background: rgba(87, 45, 50, 0.72);
+        flex-shrink: 0;
+      }
+      .announce p {
         margin: 0;
+        max-width: none;
         font-family: "Cormorant Garamond", Georgia, serif;
         font-weight: 500;
         font-style: italic;
-        font-size: clamp(3.2rem, 7vw, 5.8rem);
-        line-height: 0.95;
+        font-size: clamp(3.15rem, 5.6vw, 4.6rem);
+        line-height: 1.12;
         color: var(--wine);
       }
-      p {
-        margin: 1rem 0 0;
-        max-width: 22rem;
-        font-size: 1.05rem;
-        line-height: 1.5;
-      }
-      a {
-        display: inline-block;
-        margin-top: 1.6rem;
+      h1 {
+        margin: 0;
+        max-width: 34rem;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: clamp(1.95rem, 3.4vw, 2.55rem);
+        line-height: 1.2;
+        letter-spacing: 0.015em;
         color: var(--wine);
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        font-size: 0.78rem;
+      }
+      .lede {
+        margin: clamp(1.7rem, 3.6vh, 2.2rem) 0 0;
+        max-width: 32rem;
+        font-size: 1.02rem;
+        font-weight: 400;
+        line-height: 1.8;
+        letter-spacing: 0.018em;
+        color: rgba(58, 28, 32, 0.82);
+      }
+      a.insta {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        margin-top: clamp(2rem, 4vh, 2.6rem);
+        padding: 0.62rem 1.15rem 0.62rem 0.78rem;
+        color: var(--wine);
         text-decoration: none;
-        border-bottom: 1px solid rgba(87, 45, 50, 0.45);
-        padding-bottom: 0.15rem;
+        font-size: 0.84rem;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        line-height: 1;
+        border: 1px solid rgba(87, 45, 50, 0.4);
+        border-radius: 0.45rem;
+        background: rgba(255, 250, 246, 0.62);
+        transition: transform 0.35s ease, background 0.35s ease, border-color 0.35s ease;
+      }
+      a.insta:hover {
+        transform: translateY(-3px);
+        background: rgba(255, 250, 246, 0.92);
+        border-color: rgba(87, 45, 50, 0.72);
+      }
+      a.insta svg {
+        width: 1.15rem;
+        height: 1.15rem;
+        display: block;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .bg::before,
+        .lockup,
+        .announce p,
+        .announce-rule,
+        h1,
+        .lede,
+        a.insta,
+        main,
+        .enter-lockup,
+        .enter-word,
+        .veil {
+          animation: none;
+          transition: none;
+        }
+        body.is-open main { opacity: 1; }
+        body.is-open .veil { display: none; }
       }
       @media (max-width: 720px) {
-        .bg {
-          background:
-            linear-gradient(180deg, rgba(247, 241, 236, 0.82) 0%, rgba(247, 241, 236, 0.35) 42%, rgba(247, 241, 236, 0.05) 70%),
-            url("assets/hero.jpg") center 20% / cover no-repeat;
+        .bg::before { background-position: center 20%; }
+        .bg::after {
+          background: linear-gradient(180deg, rgba(247, 241, 236, 0.82) 0%, rgba(247, 241, 236, 0.35) 42%, rgba(247, 241, 236, 0.05) 70%);
         }
         main { align-items: flex-start; padding-top: 12vh; }
+        .brand-row {
+          flex-direction: column;
+          align-items: flex-start;
+          margin-bottom: 2.25rem;
+        }
+        .announce { margin-bottom: 0; }
       }
     </style>
   </head>
   <body>
+    <div class="veil">
+      <button class="unwrap" type="button" aria-label="Enter">
+        <img class="enter-lockup" src="assets/lockup.png" alt="Aasna — For every aesthetic girl" />
+        <span class="enter-word">Enter</span>
+      </button>
+    </div>
     <div class="bg" aria-hidden="true"></div>
     <main>
-      <div>
-        <img class="lockup" src="assets/wordmark.png" alt="Aasna — For every aesthetic girl" />
-        <h1>Coming soon</h1>
-        <p>Designed to be noticed, made to be remembered.</p>
-        <a href="https://www.instagram.com/aasna_aesthetics/">@aasna_aesthetics</a>
+      <div class="copy">
+        <div class="brand-row">
+          <img class="lockup" src="assets/lockup.png" alt="Aasna — For every aesthetic girl" />
+          <div class="announce">
+            <span class="announce-rule" aria-hidden="true"></span>
+            <p>Aasna is getting<br />a new home!</p>
+          </div>
+        </div>
+        <h1>Our new website launches soon</h1>
+        <p class="lede">We can't wait for you to experience our world online. Soon, you can explore, fall in love, and shop your favourites, all in one place.</p>
+        <a class="insta" href="https://www.instagram.com/aasna_aesthetics/">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"></rect>
+            <circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+            <circle cx="17.15" cy="6.85" r="1.05" fill="currentColor"></circle>
+          </svg>
+          <span>aasna_aesthetics</span>
+        </a>
       </div>
     </main>
+    <audio id="bgm" src="assets/night.mp3" loop autoplay preload="auto"></audio>
+    <button class="sound" type="button" hidden>Sound on</button>
+    <script>
+      const unwrap = document.querySelector(".unwrap");
+      const bgm = document.getElementById("bgm");
+      const sound = document.querySelector(".sound");
+      sound.hidden = false;
+      bgm.play().catch(() => {});
+      unwrap.addEventListener("click", () => {
+        bgm.play();
+        sound.hidden = false;
+        document.body.classList.add("is-open");
+        window.setTimeout(() => {
+          document.querySelector(".veil").style.display = "none";
+        }, 2300);
+      });
+      sound.addEventListener("click", () => {
+        if (bgm.paused) {
+          bgm.play();
+          sound.textContent = "Sound on";
+        } else {
+          bgm.pause();
+          sound.textContent = "Sound off";
+        }
+      });
+    </script>
   </body>
 </html>
