@@ -3,66 +3,154 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>About — Aasna</title>
-    <meta name="description" content="About Aasna — online aesthetic clothing for women." />
+    <title>About ? Aasna</title>
+    <meta name="description" content="About Aasna ? online aesthetic clothing for women." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Figtree:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="icon" href="assets/brand/mark.png" />
+    <link rel="stylesheet" href="css/styles.css?v=bag3" />
+    <link rel="icon" href="assets/brand/favicon.png" />
   </head>
   <body data-page="about">
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <nav class="nav" aria-label="Primary">
         <a class="brand" href="index.html">
-          <img class="brand-mark" src="assets/brand/mark-dark.png" alt="" />
-          <img class="brand-wordmark" src="assets/brand/wordmark-dark.png" alt="Aasna" />
+          <img class="brand-logo" src="assets/brand/nav-logo.png" alt="" />
+          <img class="brand-name" src="assets/brand/nav-lockup.png" alt="Aasna — For every aesthetic girl" />
         </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-          Menu
-        </button>
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="about.html" aria-current="page">About</a></li>
-          <li>
-            <a class="nav-cta" data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire</a>
+          <li class="nav-drop">
+            <a href="shop.html">Collection <span class="nav-caret" aria-hidden="true"></span></a>
+            <ul class="nav-menu">
+              <li><a href="shop.html">All</a></li>
+              <li><a href="shop.html?line=everyday">Everyday Essentials</a></li>
+              <li><a href="shop.html?line=fusion">Fusion</a></li>
+              <li><a href="shop.html?line=signature">Signature</a></li>
+              <li><a href="shop.html?line=poshak">Poshak</a></li>
+              <li><a href="shop.html?line=silhouette">Silhouette</a></li>
+            </ul>
           </li>
+          <li><a href="shop.html">New Arrivals</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
         </ul>
+        <div class="nav-tools">
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+            <span class="menu-toggle-bars"></span>
+          </button>
+          <button class="nav-icon" type="button" data-nav-search aria-expanded="false" aria-controls="nav-search" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M16 16.5 20 20.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+          </button>
+          <a class="nav-icon" href="shop.html" aria-label="Wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.2S5.2 14.9 5.2 10.2a3.9 3.9 0 0 1 6.8-2.6 3.9 3.9 0 0 1 6.8 2.6c0 4.7-6.8 9-6.8 9Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+          </a>
+          <a class="nav-icon" data-whatsapp href="https://wa.me/" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2A8.7 8.7 0 0 0 4.6 16.3L3.4 20.6l4.4-1.2A8.8 8.8 0 1 0 12 3.2Zm0 1.6a7.2 7.2 0 0 1 6.1 11.1l-.2.4.5 2-2-.6-.4.2A7.2 7.2 0 1 1 12 4.8Zm4 8.9c-.2-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.5.1l-.5.6c-.1.2-.3.2-.5.1a6 6 0 0 1-2.9-2.6c-.1-.2 0-.3.1-.5l.4-.4c.1-.1.1-.3 0-.4l-.6-1.5c-.1-.4-.3-.3-.5-.3h-.4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.5 1.1 2.6c.1.2 1.8 2.7 4.3 3.7.6.2 1.1.4 1.5.5.6.2 1.2.1 1.6-.1.5-.2 1.2-.6 1.3-1.1.2-.5.2-.9.1-1-.1-.1-.2-.1-.4-.2Z"></path></svg>
+          </a>
+        </div>
       </nav>
+      <form class="nav-search" id="nav-search" hidden action="shop.html" role="search">
+        <input type="search" name="q" placeholder="Search the collection" aria-label="Search the collection" />
+      </form>
     </header>
 
     <main id="main">
       <div class="page-hero">
         <span class="eyebrow">Our story</span>
         <h1>About Aasna</h1>
+        <p>For every aesthetic girl ? a living catalogue of pieces with taste, intention, and a personal order flow.</p>
       </div>
 
-      <section class="section">
-        <div class="about-grid">
-          <div class="about-copy">
-            <h2>For every aesthetic girl</h2>
-            <p id="about-bio">
-              Online aesthetic clothing for women. For every aesthetic girl, the perfect dress does exist.
+      <section class="section story-letter-section">
+        <article class="story-letter reveal" aria-label="A letter from Aasna">
+          <img
+            class="story-letter-watermark"
+            src="assets/brand/mark-dark.png"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="story-letter-inner">
+            <header class="story-letterhead">
+              <img
+                class="story-letterhead-logo"
+                src="assets/brand/logo-dark.png"
+                alt="Aasna - For every aesthetic girl"
+              />
+            </header>
+            <p>
+              The moment we've been waiting for is finally here. It feels a little emotional, a lot exciting,
+              and so special to us. We already know this journey is going to be interesting, and we're stepping
+              into it with full hearts. Thank you for the love you've shown us even before the beginning —
+              every bit of support truly matters to us.
             </p>
             <p>
-              This site is a living catalogue of Aasna pieces — browse looks, check details, and enquire to
-              order. We keep checkout offline so every order stays personal.
+              This logo is going to be the face of Aasna — for every aesthetic girl. So many of us dream of
+              dressing aesthetic, but wait for flea markets, online drops, or rare trips to big city stores. We
+              wanted to bring that feeling closer to you.
             </p>
-            <div class="pdp-actions">
-              <a class="btn btn-solid" href="shop.html">Browse the shop</a>
-              <a class="btn btn-outline" data-enquire href="https://www.instagram.com/aasna_aesthetics/"
-                >Message on Instagram</a
-              >
+            <p>
+              You can expect soft aesthetic vibes — starting with mukmal fabric tops, floral frocks, and
+              fusion-wear pieces that feel feminine, cozy, and modern. And with your love and support, we'll
+              slowly grow and expand.
+            </p>
+            <p>
+              Yes, this is exclusively for women — because the perfect dress does exist, and you deserve to
+              find it. We?re so excited to begin this journey with you. If you genuinely like what we're
+              building, stay with us, grow with us, and keep supporting us.
+            </p>
+            <p>
+              We?re also open to every kind of feedback. Since we're new and starting slow, we ask for your
+              patience. If there's ever any inconvenience, please tell us — we're learning, improving, and
+              doing this together with you.
+            </p>
+            <p class="story-letter-sign">With love,<br />Aasna</p>
+          </div>
+        </article>
+        <div class="story-letter-actions">
+          <a class="btn btn-solid" href="shop.html">Browse the shop</a>
+          <a class="btn btn-outline" data-enquire href="https://www.instagram.com/aasna_aesthetics/"
+            >Message on Instagram</a
+          >
+        </div>
+      </section>
+
+      <section class="section founders">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">The people behind it</span>
+            <h2>Co-founders</h2>
+            <p>Two minds, one brand.</p>
+          </div>
+        </div>
+        <div class="founders-grid">
+          <article class="founder reveal">
+            <div class="founder-media">
+              <img src="assets/brand/founders/pujitha.jpeg" alt="Pujitha Kanukollu" />
             </div>
-          </div>
-          <div class="about-visual reveal">
-            <img src="assets/products/bhupi/collage.jpeg" alt="Aasna Bhupi half-saree lookbook collage" />
-          </div>
+            <div class="founder-copy">
+              <h3>Pujitha Kanukollu</h3>
+              <p>
+                I'm in HR by profession ? but Aasna is my brainchild. I?ve always wanted to create aesthetic
+                clothing for women, and this is how I bring my taste into the clothes: pieces that feel personal,
+                intentional, and a little elevated for everyday.
+              </p>
+            </div>
+          </article>
+          <article class="founder reveal">
+            <div class="founder-media">
+              <img src="assets/brand/founders/sunil.png" alt="Portrait placeholder for Sunil Chandra" />
+            </div>
+            <div class="founder-copy">
+              <h3>Sunil Chandra</h3>
+              <p>
+                Physics and art excite me. One taught me how things work; the other, how they feel. I'm an
+                engineer by craft ? and here, I'm exploring the art. Welcome to Aasna.
+              </p>
+            </div>
+          </article>
         </div>
       </section>
     </main>
@@ -71,31 +159,47 @@
       <div class="footer-inner">
         <div>
           <div class="footer-brand">
-            <img class="footer-mark" src="assets/brand/mark.png" alt="" />
-            <img class="footer-wordmark" src="assets/brand/wordmark.png" alt="Aasna" />
+            <img class="footer-logo" src="assets/brand/footer-lockup.png" alt="Aasna - For every aesthetic girl" />
           </div>
         </div>
         <div>
-          <h3>Explore</h3>
+          <h3>Collection</h3>
           <ul>
-            <li><a href="shop.html">Shop</a></li>
+            <li><a href="shop.html">All</a></li>
+            <li><a href="shop.html?line=everyday">Everyday Essentials</a></li>
+            <li><a href="shop.html?line=fusion">Fusion</a></li>
+            <li><a href="shop.html?line=signature">Signature</a></li>
+            <li><a href="shop.html?line=poshak">Poshak</a></li>
+            <li><a href="shop.html?line=silhouette">Silhouette</a></li>
+            <li><a href="shop.html">New Arrivals</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a data-instagram href="https://www.instagram.com/aasna_aesthetics/">Instagram</a></li>
           </ul>
         </div>
         <div>
-          <h3>Order</h3>
+          <h3>Policies</h3>
           <ul>
-            <li><a data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire on Instagram</a></li>
+            <li><a href="policies.html#privacy">Privacy Policy</a></li>
+            <li><a href="policies.html#returns">Return Policy</a></li>
+            <li><a href="policies.html#shipping">Shipping Policy</a></li>
+            <li><a href="policies.html#terms">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect with us</h3>
+          <ul>
+            <li><a data-phone href="tel:+919494936939">Call us: +91 94949 36939</a></li>
+            <li><a data-whatsapp href="https://wa.me/919494936939">WhatsApp us: +91 94949 36939</a></li>
+            <li><a href="mailto:aasna.aesthetics@gmail.com">Email: aasna.aesthetics@gmail.com</a></li>
+            <li><a data-instagram href="https://www.instagram.com/aasna_aesthetics/">Instagram</a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© <span id="year"></span> Aasna. Catalogue only — payments offline.</div>
+      <div class="footer-bottom">© <span id="year"></span> Aasna</div>
     </footer>
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=bag1"></script>
   </body>
 </html>

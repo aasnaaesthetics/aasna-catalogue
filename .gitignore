@@ -43,3 +43,5 @@ Master/*.docx
 /*.webp
 /*.avif
 /*.mp4
+
+netlify-update-site.json

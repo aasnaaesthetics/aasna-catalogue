@@ -11,32 +11,53 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Figtree:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Figtree:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css" />
-    <link rel="icon" href="assets/brand/mark.png" />
+    <link rel="stylesheet" href="css/styles.css?v=bag3" />
+    <link rel="icon" href="assets/brand/favicon.png" />
   </head>
   <body data-page="home">
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <nav class="nav" aria-label="Primary">
         <a class="brand" href="index.html">
-          <img class="brand-mark" src="assets/brand/mark-dark.png" alt="" />
-          <img class="brand-wordmark" src="assets/brand/wordmark-dark.png" alt="Aasna" />
+          <img class="brand-logo" src="assets/brand/nav-logo.png" alt="" />
+          <img class="brand-name" src="assets/brand/nav-lockup.png" alt="Aasna — For every aesthetic girl" />
         </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-          Menu
-        </button>
         <ul class="nav-links" id="nav-links">
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="about.html">About</a></li>
-          <li>
-            <a class="nav-cta" data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire</a>
+          <li class="nav-drop">
+            <a href="shop.html">Collection <span class="nav-caret" aria-hidden="true"></span></a>
+            <ul class="nav-menu">
+              <li><a href="shop.html">All</a></li>
+              <li><a href="shop.html?line=everyday">Everyday Essentials</a></li>
+              <li><a href="shop.html?line=fusion">Fusion</a></li>
+              <li><a href="shop.html?line=signature">Signature</a></li>
+              <li><a href="shop.html?line=poshak">Poshak</a></li>
+              <li><a href="shop.html?line=silhouette">Silhouette</a></li>
+            </ul>
           </li>
+          <li><a href="shop.html">New Arrivals</a></li>
+          <li><a href="about.html">About</a></li>
         </ul>
+        <div class="nav-tools">
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+            <span class="menu-toggle-bars"></span>
+          </button>
+          <button class="nav-icon" type="button" data-nav-search aria-expanded="false" aria-controls="nav-search" aria-label="Search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M16 16.5 20 20.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+          </button>
+          <a class="nav-icon" href="shop.html" aria-label="Wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.2S5.2 14.9 5.2 10.2a3.9 3.9 0 0 1 6.8-2.6 3.9 3.9 0 0 1 6.8 2.6c0 4.7-6.8 9-6.8 9Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+          </a>
+          <a class="nav-icon" data-whatsapp href="https://wa.me/" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2A8.7 8.7 0 0 0 4.6 16.3L3.4 20.6l4.4-1.2A8.8 8.8 0 1 0 12 3.2Zm0 1.6a7.2 7.2 0 0 1 6.1 11.1l-.2.4.5 2-2-.6-.4.2A7.2 7.2 0 1 1 12 4.8Zm4 8.9c-.2-.1-1.2-.6-1.4-.7-.2-.1-.3-.1-.5.1l-.5.6c-.1.2-.3.2-.5.1a6 6 0 0 1-2.9-2.6c-.1-.2 0-.3.1-.5l.4-.4c.1-.1.1-.3 0-.4l-.6-1.5c-.1-.4-.3-.3-.5-.3h-.4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.1s.9 2.5 1.1 2.6c.1.2 1.8 2.7 4.3 3.7.6.2 1.1.4 1.5.5.6.2 1.2.1 1.6-.1.5-.2 1.2-.6 1.3-1.1.2-.5.2-.9.1-1-.1-.1-.2-.1-.4-.2Z"></path></svg>
+          </a>
+        </div>
       </nav>
+      <form class="nav-search" id="nav-search" hidden action="shop.html" role="search">
+        <input type="search" name="q" placeholder="Search the collection" aria-label="Search the collection" />
+      </form>
     </header>
 
     <main id="main">
@@ -48,39 +69,46 @@
             muted
             loop
             playsinline
-            poster="assets/products/corset/1.png"
+            poster="assets/hero/landing.jpg"
           >
-            <source src="assets/products/corset/hero.mp4" type="video/mp4" />
+            <source src="assets/hero/landing.mp4" type="video/mp4" />
           </video>
         </div>
         <div class="hero-content">
-          <div class="hero-brand">
-            <img class="hero-mark" src="assets/brand/mark.png" alt="" />
-            <img class="hero-wordmark" src="assets/brand/wordmark.png" alt="Aasna" />
-          </div>
-          <h1>Online aesthetic clothing for women</h1>
-          <p>Browse the catalogue, then enquire to order.</p>
+          <h1 class="hero-line">Welcome to Aasna</h1>
+          <p class="hero-tagline">Designed to be noticed, made to be remembered.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="shop.html">View collection</a>
-            <a class="btn btn-ghost" data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire</a>
+            <a class="btn btn-ghost" data-enquire data-enquire-label="Instagram" href="https://www.instagram.com/aasna_aesthetics/">Instagram</a>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Featured</span>
-            <h2>Our collection</h2>
-            <p>A living catalogue — tap a piece for details, then enquire to order. No checkout, no payment online.</p>
-          </div>
-          <a class="btn btn-outline" href="shop.html">All pieces</a>
-        </div>
-        <div class="product-grid" id="featured-grid"></div>
+      <section class="intro-band">
+        <p>Discover a wardrobe designed to stand out. From everyday favorites that feel extra special to head-turning event wear and rich traditional styles, every collection celebrates the beauty of being unapologetically you.</p>
       </section>
+
+      <div id="collection-lines">
+        <section class="section catalogue-chapter">
+          <div class="chapter-head">
+            <div>
+              <h2>All</h2>
+            </div>
+            <a href="shop.html">View all</a>
+          </div>
+          <div class="product-grid" id="all-grid"></div>
+        </section>
+      </div>
 
       <section class="statement">
         <p>For every aesthetic girl, the perfect dress does exist.</p>
+      </section>
+
+      <section class="instagram-close">
+        <span class="eyebrow">See it worn</span>
+        <h2>@aasna_aesthetics</h2>
+        <p>New pieces, sold-out notes, and how to order — on Instagram.</p>
+        <a class="btn btn-outline" data-instagram href="https://www.instagram.com/aasna_aesthetics/">Open Instagram</a>
       </section>
     </main>
 
@@ -88,31 +116,47 @@
       <div class="footer-inner">
         <div>
           <div class="footer-brand">
-            <img class="footer-mark" src="assets/brand/mark.png" alt="" />
-            <img class="footer-wordmark" src="assets/brand/wordmark.png" alt="Aasna" />
+            <img class="footer-logo" src="assets/brand/footer-lockup.png" alt="Aasna - For every aesthetic girl" />
           </div>
         </div>
         <div>
-          <h3>Explore</h3>
+          <h3>Collection</h3>
           <ul>
-            <li><a href="shop.html">Shop</a></li>
+            <li><a href="shop.html">All</a></li>
+            <li><a href="shop.html?line=everyday">Everyday Essentials</a></li>
+            <li><a href="shop.html?line=fusion">Fusion</a></li>
+            <li><a href="shop.html?line=signature">Signature</a></li>
+            <li><a href="shop.html?line=poshak">Poshak</a></li>
+            <li><a href="shop.html?line=silhouette">Silhouette</a></li>
+            <li><a href="shop.html">New Arrivals</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a data-instagram href="https://www.instagram.com/aasna_aesthetics/">Instagram</a></li>
           </ul>
         </div>
         <div>
-          <h3>Order</h3>
+          <h3>Policies</h3>
           <ul>
-            <li><a data-enquire href="https://www.instagram.com/aasna_aesthetics/">Enquire on Instagram</a></li>
+            <li><a href="policies.html#privacy">Privacy Policy</a></li>
+            <li><a href="policies.html#returns">Return Policy</a></li>
+            <li><a href="policies.html#shipping">Shipping Policy</a></li>
+            <li><a href="policies.html#terms">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Connect with us</h3>
+          <ul>
+            <li><a data-phone href="tel:+919494936939">Call us: +91 94949 36939</a></li>
+            <li><a data-whatsapp href="https://wa.me/919494936939">WhatsApp us: +91 94949 36939</a></li>
+            <li><a href="mailto:aasna.aesthetics@gmail.com">Email: aasna.aesthetics@gmail.com</a></li>
+            <li><a data-instagram href="https://www.instagram.com/aasna_aesthetics/">Instagram</a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">© <span id="year"></span> Aasna. Catalogue only — payments offline.</div>
+      <div class="footer-bottom">© <span id="year"></span> Aasna</div>
     </footer>
 
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();
     </script>
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=bag1"></script>
   </body>
 </html>

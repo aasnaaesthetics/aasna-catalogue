@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aasna — Coming soon</title>
+    <meta name="description" content="Aasna is coming soon. Designed to be noticed, made to be remembered." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Figtree:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/favicon.png" />
+    <style>
+      :root {
+        --wine: #572d32;
+        --wine-deep: #3a1c20;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; }
+      body {
+        min-height: 100vh;
+        color: var(--wine-deep);
+        font-family: Figtree, system-ui, sans-serif;
+      }
+      .bg {
+        position: fixed;
+        inset: 0;
+        background:
+          linear-gradient(90deg, rgba(247, 241, 236, 0.78) 0%, rgba(247, 241, 236, 0.42) 34%, rgba(247, 241, 236, 0.08) 58%, transparent 72%),
+          url("assets/hero.jpg") center right / cover no-repeat;
+      }
+      main {
+        position: relative;
+        z-index: 1;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        padding: clamp(2.5rem, 8vh, 5rem) clamp(1.4rem, 7vw, 6.5rem);
+      }
+      .lockup {
+        display: block;
+        height: clamp(72px, 12vw, 108px);
+        width: auto;
+        margin-bottom: 1.4rem;
+      }
+      h1 {
+        margin: 0;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-weight: 500;
+        font-style: italic;
+        font-size: clamp(3.2rem, 7vw, 5.8rem);
+        line-height: 0.95;
+        color: var(--wine);
+      }
+      p {
+        margin: 1rem 0 0;
+        max-width: 22rem;
+        font-size: 1.05rem;
+        line-height: 1.5;
+      }
+      a {
+        display: inline-block;
+        margin-top: 1.6rem;
+        color: var(--wine);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-size: 0.78rem;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(87, 45, 50, 0.45);
+        padding-bottom: 0.15rem;
+      }
+      @media (max-width: 720px) {
+        .bg {
+          background:
+            linear-gradient(180deg, rgba(247, 241, 236, 0.82) 0%, rgba(247, 241, 236, 0.35) 42%, rgba(247, 241, 236, 0.05) 70%),
+            url("assets/hero.jpg") center 20% / cover no-repeat;
+        }
+        main { align-items: flex-start; padding-top: 12vh; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+    <main>
+      <div>
+        <img class="lockup" src="assets/wordmark.png" alt="Aasna — For every aesthetic girl" />
+        <h1>Coming soon</h1>
+        <p>Designed to be noticed, made to be remembered.</p>
+        <a href="https://www.instagram.com/aasna_aesthetics/">@aasna_aesthetics</a>
+      </div>
+    </main>
+  </body>
+</html>
