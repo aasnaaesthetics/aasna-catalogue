@@ -1,70 +1,212 @@
 [
   {
-    "id": "white-palm-dress",
-    "code": "101",
-    "name": "White Palm Dress",
-    "kind": "Dress",
-    "short": "A minimalist sleeveless khadi dress, with palm prints at the hem and pocket.",
-    "description": "Embrace effortless elegance with this minimalist sleeveless dress crafted from pure, breathable khadi cotton. Designed in an off-white hue, it features a clean round neck, a gathered waist, and stylish palm tree motif prints detailing the hemline and patch pocket. Complete with two practical pockets, this dress is perfect for casual outings, summer days, or relaxed weekends.",
-    "fabric": "Pure khadi cotton",
+    "id": "rangrez-choli",
+    "code": "201",
+    "name": "Rangrez Choli",
+    "kind": "Set",
+    "line": "ethnic",
+    "price": 4500,
+    "short": "Sage Green Textured Silk Lehenga Set",
+    "description": "Elegantly crafted for effortless charm, this two-piece set pairs a subtle sage green flared skirt with a floral-embroidered cropped blouse. Featuring a rich, textured weave that holds a classic drape, it’s designed to bring a refined touch to your festive and celebration wardrobe.Made for weddings, festive evenings and celebrations where you want to make an effortless statement.",
+    "fabric": "Pure Tussar Silk",
     "images": [
-      "assets/products/palm/1.png",
-      "assets/products/palm/2.png",
-      "assets/products/palm/3.png"
+      "assets/products/rangrez-choli/1.png",
+      "assets/products/rangrez-choli/2.png"
     ],
     "details": [
-      ["Color", "Off-white"],
-      ["Design", "Palm motif print at hemline and pocket"],
-      ["Neckline", "Round neck"],
-      ["Sleeves", "Sleeveless"],
-      ["Features", "2 pockets, including a front patch pocket"],
-      ["Sizes", "S, M, L"],
-      ["Wash care", "Machine wash. Do not bleach. Dry in shade."]
+      ["Set Includes", "Flared Skirt (Lehenga) & Fitted Blouse"],
+      ["Skirt Fabric", "Pure Tussar Silk"],
+      ["Blouse fabric", "Floral Chanderi Silk printed, richly detailed blous"],
+      ["Neckline", "Deep scoop back"],
+      ["Closure", "Back zip closure on blouse"],
+      ["Size", "S, M"],
+      ["Care Instructions", "Hand wash gently or dry clean only. Do not machine wash."]
     ]
   },
   {
-    "id": "marigold-mist-top",
-    "code": "102",
-    "name": "Marigold Mist Top",
-    "kind": "Top",
-    "short": "Fresh, playful, and effortlessly you. For days that need a little something extra.",
-    "description": "Radiate easy, sunny charm with this breezy peplum top crafted from pure, breathable cotton. Featuring a soft white base adorned with cheerful yellow floral tie-dye prints, this top is styled with feminine tie-up shoulder straps and a flared peplum waistline. Perfect for brunch dates, casual day outs, or summer vacations.",
-    "fabric": "Pure cotton",
+    "id": "nara-rang",
+    "code": "202",
+    "name": "Nara Rang",
+    "kind": "Set",
+    "line": "ethnic",
+    "price": 4500,
+    "short": "Rooted in tradition, styled for today.",
+    "description": "This beautiful stitched lehenga is crafted in pure Narayana Peta cotton, bringing together the charm of handloom-inspired textures with an effortlessly elegant silhouette. Lightweight, breathable, and easy to wear, it’s finished with a thoughtfully detailed blouse and flowing lehenga for a graceful festive look. Perfect for Dasara, Garba nights, festive gatherings, and intimate celebrations, this is a timeless piece you’ll reach for whenever the occasion calls for something special.",
+    "fabric": "Pure Cotton",
     "images": [
-      "assets/products/yellow/1.jpeg",
-      "assets/products/yellow/2.jpeg",
-      "assets/products/yellow/3.png"
+      "assets/products/nara-rang/2.png"
     ],
     "details": [
-      ["Color", "White and yellow"],
-      ["Print", "Floral tie-dye / watercolor motif"],
-      ["Neckline", "Square / sweetheart-style neckline"],
-      ["Straps", "Adjustable shoulder tie-up straps"],
-      ["Fit", "Flared peplum silhouette"],
-      ["Sizes", "S, M"],
+      ["Style", "Stitched Lehenga Set"],
+      ["Occasion", "Festive | Traditional | Celebrations"],
+      ["Care Instructions", "Hand wash gently or dry clean only. Do not machine wash."]
+    ]
+  },
+  {
+    "id": "daisy-skies",
+    "code": "301",
+    "name": "Daisy Skies",
+    "kind": "Dress",
+    "line": "signature",
+    "price": 4599,
+    "short": "A soft blue statement dress made for slow days and sunny plans.",
+    "description": "Designed with delicate floral embroidery, a gathered bust and playful tie-up shoulder straps, this flowy silhouette brings together effortless comfort and feminine charm. Light, airy and easy to style, Bluebell Bloom is perfect for brunch dates, weekend getaways, vacations and warm summer evenings.",
+    "fabric": "Premium Mul Cotton",
+    "images": [
+      "assets/products/daisy-skies/1.png",
+      "assets/products/daisy-skies/2.png"
+    ],
+    "details": [
+      ["Available Sizes", "S, M & L"],
+      ["Fabric Feel", "Lightweight, soft & breathable"],
+      ["Wash Care", "Do not machine wash. Gentle hand wash recommended."],
+      ["Customization", "Customizations are available on request at an additional cost. Pricing may vary depending on the customization/model selected."],
+      ["Fit", "Comfortable, easy-breezy fit designed for effortless wear"],
+      ["Craftsmanship", "Carefully crafted with attention to detail for a comfortable and elegant finish."]
+    ]
+  },
+  {
+    "id": "the-corset",
+    "code": "302",
+    "name": "The Corset",
+    "kind": "Dress",
+    "line": "signature",
+    "price": 4599,
+    "short": "The dress that makes an entrance without asking for attention.",
+    "description": "A structured corset silhouette with soft, wavy organza layers, made for parties, celebrations and nights you’ll want to remember. Designed to bring drama without feeling overdone, this piece is all about effortless elegance and a statement-making silhouette.",
+    "fabric": "Pure Organza",
+    "images": [
+      "assets/products/the-corset/5.png",
+      "assets/products/the-corset/4.png",
+      "assets/products/the-corset/3.png"
+    ],
+    "details": [
+      ["Silhouette", "Structured Corset"],
+      ["Detail", "Wavy Organza Layers"],
+      ["Size", "S, M"],
+      ["Wash Care", "Do Not Machine Wash"],
+      ["Customization", "Sleeves can be customized at an additional cost, depending on the selected design/model."]
+    ]
+  },
+  {
+    "id": "beach-please",
+    "code": "303",
+    "name": "Beach Please",
+    "kind": "Dress",
+    "line": "signature",
+    "short": "Made for salty hair, sun-kissed skin and plans that start at the beach. 🌊",
+    "description": "Beach Please is your effortless holiday essential, crafted in soft Jaipuri cotton with a flattering halter neckline that keeps the look playful, breezy and easy. Designed with a full back for comfortable coverage, this pure cotton dress lets you look put-together without trying too hard. Perfect for beach strolls, sunset plans, vacation brunches and everywhere in between.",
+    "fabric": "Pure Jaipuri Cotton",
+    "images": [
+      "assets/products/beach-please/1.png",
+      "assets/products/beach-please/2.png"
+    ],
+    "details": [
+      ["Neck", "Halter Neck"],
+      ["Back", "Full Back"],
+      ["Fit", "Easy & Breezy"],
+      ["Size", "S, M"],
+      ["Wash Care", "Machine Wash"]
+    ]
+  },
+  {
+    "id": "white-daisy",
+    "code": "304",
+    "name": "White Daisy",
+    "kind": "Dress",
+    "line": "signature",
+    "price": 3500,
+    "short": "Effortlessly charming and breathable, this off-white midi dress is crafted from soft, pure mul cotton.",
+    "description": "Featuring intricate hand embroidery across the bodice, puff sleeves, and hemline, it is finished with a sweet sweetheart neckline and fabric-covered front buttons. Perfect for daytime gatherings, brunch dates, or casual celebrations.",
+    "fabric": "Premium Mul Cotton",
+    "images": [
+      "assets/products/white-daisy/2.png",
+      "assets/products/white-daisy/1.png"
+    ],
+    "details": [
+      ["Available Sizes", "S, M & L"],
+      ["Fabric Feel", "Lightweight, soft & breathable"],
+      ["Color", "Off-White"],
+      ["Craft", "Hand Embroidery"],
+      ["Neckline", "Sweetheart Neck"],
+      ["Sleeves", "Puff sleeves"],
+      ["Wash Care", "Do not machine wash. Gentle hand wash recommended."],
+      ["Customization", "Customizations are available on request at an additional cost. Pricing may vary depending on the customization/model selected."],
+      ["Fit", "Comfortable, easy-breezy fit designed for effortless wear"],
+      ["Craftsmanship", "Carefully crafted with attention to detail for a comfortable and elegant finish."]
+    ]
+  },
+  {
+    "id": "cinnamon-chic",
+    "code": "101",
+    "name": "Cinnamon Chic",
+    "kind": "Dress",
+    "line": "everyday",
+    "price": 1979,
+    "short": "Pure cotton in a warm cinnamon brown, finished with minimal white lace. Easy-going, comfortable and made for everyday wear.",
+    "description": "Structured, sophisticated, and effortlessly elegant, this rust-terracotta midi dress is crafted from premium breathable cotton. Designed with a neat Mandarin V-neckline and tailored short sleeves, it features striking off-white floral hand-appliqué and embroidery work accents at the chest and lower skirt. A perfect choice for workday sophistication, casual luncheons, or relaxed evening gatherings.",
+    "fabric": "Cotton",
+    "images": [
+      "assets/products/cinnamon-chic/1.png",
+      "assets/products/cinnamon-chic/2.png"
+    ],
+    "details": [
+      ["Color", "Rust / Terracotta Brown"],
+      ["Craft", "Attached Off-White Floral Lace Motifs"],
+      ["Neckline", "Mandarin Collar with V-Cutout"],
+      ["Sleeves", "Short Sleeves"],
+      ["Length", "Midi Length"],
+      ["Fit", "Structured A-Line Silhouette"],
+      ["Features", "2 Pockets"],
+      ["Sizes Available", "S, M, L"],
+      ["Wash care", "Machine was"]
+    ]
+  },
+  {
+    "id": "golden-hour-top",
+    "code": "102",
+    "name": "Golden Hour Top",
+    "kind": "Top",
+    "line": "everyday",
+    "short": "A soft yellow moment for your everyday wardrobe. Clean, understated, and just enough to brighten the look.",
+    "description": "Brighten up your summer wardrobe with this vibrant mustard yellow sleeveless tunic crafted from pure cotton. Featuring a neat Mandarin V-neck collar and subtle pin-tuck details, it is finished with delicate embroidered geometric border patterns along the hemline. Complete with functional side pockets, this versatile piece pairs perfectly with wide-leg pants or classic denim jeans.",
+    "fabric": "Pure Cotton",
+    "images": [
+      "assets/products/golden-hour-top/2.png",
+      "assets/products/golden-hour-top/1.png"
+    ],
+    "details": [
+      ["Color", "Mustard Yellow"],
+      ["Neckline", "Mandarin Collar with V-Cutout"],
+      ["Sleeves", "Sleeveless"],
+      ["Details", "Subtle pin-tucks and embroidered border work at the hem"],
+      ["Features", "Side Pockets"],
+      ["Fit", "A-Line Casual Fit"],
+      ["Pockets", "2 pockets included"],
       ["Wash care", "Machine wash"]
     ]
   },
   {
-    "id": "tribal-print-black-halter",
+    "id": "marigold-mist-top",
     "code": "103",
-    "name": "Tribal Print Black Halter Neck",
+    "name": "Marigold Mist Top",
     "kind": "Top",
-    "short": "Simple, sleek, and never out of place. The kind of black you’ll keep coming back to.",
-    "description": "Add a touch of bohemian elegance with this sleeveless top crafted from pure cotton. Adorned with tribal geometric motifs on a dark base, it features a flattering halter-inspired V-neckline at the front and a keyhole tie-up closure at the back. Pair it with trousers, skirts, or jeans.",
-    "fabric": "Pure cotton",
+    "line": "everyday",
+    "price": 749,
+    "short": "For days that need a little something extra. Fresh, playful and effortlessly you.",
+    "description": "Radiate easy, sunny charm with this breezy peplum top crafted from pure, breathable cotton. Featuring a soft white base adorned with cheerful yellow floral tie-dye prints, this top is styled with feminine tie-up shoulder straps and a flared peplum waistline. Perfect for brunch dates, casual day outs, or summer vacations.",
+    "fabric": "Pure Cotton",
     "images": [
-      "assets/products/black/1.png",
-      "assets/products/black/2.png"
+      "assets/products/marigold-mist-top/2.png",
+      "assets/products/marigold-mist-top/1.png"
     ],
     "details": [
-      ["Color", "Black and beige"],
-      ["Print", "Tribal / geometric motif"],
-      ["Neckline", "Front V-neck / halter cutout"],
-      ["Back", "Keyhole with tie-up straps"],
-      ["Sleeves", "Sleeveless"],
-      ["Fit", "Relaxed"],
-      ["Sizes", "S"],
+      ["Color", "White & Yellow"],
+      ["Print", "Floral Tie-Dye / Watercolor Motif"],
+      ["Neckline", "Square / Sweetheart-style Neckline"],
+      ["Straps", "Adjustable Shoulder Tie-Up Straps"],
+      ["Fit", "Flared Peplum Silhouette"],
+      ["Sizes Available", "S, M"],
       ["Wash care", "Machine wash"]
     ]
   },
@@ -73,190 +215,24 @@
     "code": "104",
     "name": "Blue Rosie",
     "kind": "Dress",
-    "short": "Soft blue and blooming with charm. Made for brunches, getaways, and everything in between.",
-    "description": "Brighten your wardrobe with this vibrant teal midi dress crafted from lightweight georgette. Featuring digital floral prints, a sleeveless round-neck silhouette, and a pleated flared skirt, it is finished with two front patch pockets. Perfect for day events, casual outings, or celebratory gatherings.",
+    "line": "everyday",
+    "short": "Soft blue and blooming with charm. Made for brunches, getaways and everything in between.",
+    "description": "Brighten your wardrobe with this vibrant teal midi dress crafted from lightweight georgette. Featuring elegant digital floral prints, a sleeveless round-neck silhouette, and a pleated flared skirt, this dress combines effortless grace with functional style—complete with two front patch pockets for added convenience. Perfect for day events, casual outings, or celebratory gatherings.",
     "fabric": "Georgette",
-    "images": [],
-    "details": [
-      ["Color", "Teal blue"],
-      ["Print", "Floral digital print"],
-      ["Neckline", "Round neck"],
-      ["Sleeves", "Sleeveless"],
-      ["Features", "2 front patch pockets"],
-      ["Fit", "Pleated waist with an A-line silhouette"],
-      ["Length", "Midi"],
-      ["Sizes", "S"],
-      ["Wash care", "Machine wash on a gentle cycle with mild detergent. Dry in shade."]
-    ]
-  },
-  {
-    "id": "desi-chic",
-    "code": "105",
-    "name": "Desi Chic",
-    "kind": "Top",
-    "short": "Casual, desi, and made for styling your way. Pair it with flowy pants and keep it effortlessly chic.",
-    "description": "This square-neck sleeveless top is crafted from pure, breathable cotton. Tribal geometric motifs sit on a rich black ground, in a comfortable silhouette you can wear with trousers, skirts, or jeans.",
-    "fabric": "Pure cotton",
-    "images": [],
-    "details": [
-      ["Color", "Black and beige"],
-      ["Print", "Tribal / geometric motif"],
-      ["Neckline", "Square neck, wide shoulder straps"],
-      ["Sleeves", "Sleeveless"],
-      ["Fit", "Relaxed"],
-      ["Sizes", "S, M"],
-      ["Wash care", "Machine wash"]
-    ]
-  },
-  {
-    "id": "golden-hour-top",
-    "code": "106",
-    "name": "Golden Hour Top",
-    "kind": "Top",
-    "short": "A soft yellow moment for your everyday wardrobe. Clean, understated, and just enough to brighten the look.",
-    "description": "This mustard yellow sleeveless tunic is crafted from pure cotton, with a Mandarin V-neck collar, subtle pin-tucks, and an embroidered geometric border along the hem. Side pockets make it easy to wear with wide-leg pants or denim.",
-    "fabric": "Pure cotton",
-    "images": [],
-    "details": [
-      ["Color", "Mustard yellow"],
-      ["Neckline", "Mandarin collar with a V cutout"],
-      ["Sleeves", "Sleeveless"],
-      ["Details", "Pin-tucks and embroidered border work at the hem"],
-      ["Features", "2 side pockets"],
-      ["Fit", "A-line"],
-      ["Wash care", "Machine wash"]
-    ]
-  },
-  {
-    "id": "cinnamon-chic",
-    "code": "107",
-    "name": "Cinnamon Chic",
-    "kind": "Dress",
-    "short": "Pure cotton in a warm cinnamon brown, finished with minimal white lace. Easy-going, and made for everyday wear.",
-    "description": "Structured and quietly elegant, this rust-terracotta midi dress is crafted from breathable cotton. A Mandarin V-neckline and short sleeves are finished with off-white floral hand-appliqué and embroidery at the chest and lower skirt. Made for workdays, luncheons, or a relaxed evening.",
-    "fabric": "Cotton",
-    "images": [],
-    "details": [
-      ["Color", "Rust / terracotta brown"],
-      ["Craft", "Off-white floral lace motifs"],
-      ["Neckline", "Mandarin collar with a V cutout"],
-      ["Sleeves", "Short sleeves"],
-      ["Length", "Midi"],
-      ["Fit", "Structured A-line"],
-      ["Features", "2 pockets"],
-      ["Sizes", "S, M, L"],
-      ["Wash care", "Machine wash"]
-    ]
-  },
-  {
-    "id": "rangrez-choli",
-    "code": "201",
-    "name": "Rangrez Choli",
-    "kind": "Set",
-    "short": "A sage green lehenga set for weddings, festive evenings, and celebrations.",
-    "description": "Elegantly crafted for effortless charm, this two-piece set pairs a subtle sage green flared skirt with a floral-embroidered cropped blouse. A textured weave holds a classic drape, bringing a refined touch to festive dressing. Made for weddings, festive evenings, and celebrations where you want to make a statement without trying too hard.",
-    "fabric": "Tussar silk skirt, floral chanderi silk blouse",
-    "images": [],
-    "details": [
-      ["Set", "Flared lehenga skirt and fitted blouse"],
-      ["Skirt", "Pure tussar silk"],
-      ["Blouse", "Floral chanderi silk"],
-      ["Neckline", "Deep scoop back"],
-      ["Closure", "Back zip on the blouse"],
-      ["Sizes", "S, M"],
-      ["Wash care", "Hand wash gently or dry clean. Do not machine wash."]
-    ]
-  },
-  {
-    "id": "nara-rang",
-    "code": "202",
-    "name": "Nara Rang",
-    "kind": "Set",
-    "short": "Rooted in tradition, styled for today. A stitched lehenga in Narayana Peta cotton.",
-    "description": "This stitched lehenga is crafted in pure Narayana Peta cotton, bringing handloom-inspired texture into an easy silhouette. Lightweight and breathable, it is finished with a detailed blouse and a flowing lehenga. Perfect for Dasara, Garba nights, festive gatherings, and intimate celebrations.",
-    "fabric": "Pure cotton",
-    "images": [],
-    "details": [
-      ["Style", "Stitched lehenga set"],
-      ["Occasion", "Festive, traditional, celebrations"],
-      ["Wash care", "Hand wash gently or dry clean. Do not machine wash."]
-    ]
-  },
-  {
-    "id": "white-daisy",
-    "code": "301",
-    "name": "White Daisy",
-    "kind": "Dress",
-    "short": "An off-white mul cotton midi with hand embroidery, puff sleeves, and a sweetheart neck.",
-    "description": "Effortlessly charming and breathable, this off-white midi dress is crafted from soft mul cotton. Hand embroidery runs across the bodice, puff sleeves, and hem, finished with a sweetheart neckline and fabric-covered front buttons. Perfect for daytime gatherings, brunch, or a casual celebration.",
-    "fabric": "Mul cotton",
-    "images": [],
-    "details": [
-      ["Color", "Off-white"],
-      ["Craft", "Hand embroidery"],
-      ["Neckline", "Sweetheart neck"],
-      ["Sleeves", "Puff sleeves"],
-      ["Feel", "Lightweight, soft, and breathable"],
-      ["Sizes", "S, M, L"],
-      ["Fit", "Comfortable and easy"],
-      ["Wash care", "Gentle hand wash. Do not machine wash."],
-      ["Customization", "Available on request, at an additional cost."]
-    ]
-  },
-  {
-    "id": "daisy-skies",
-    "code": "302",
-    "name": "Daisy Skies",
-    "kind": "Dress",
-    "short": "A soft blue statement dress for slow days and sunny plans.",
-    "description": "Designed with delicate floral embroidery, a gathered bust, and playful tie-up shoulder straps, this flowy silhouette brings together comfort and charm. Light, airy, and easy to style, Daisy Skies is perfect for brunch, weekend getaways, vacations, and warm evenings.",
-    "fabric": "Mul cotton",
-    "images": [],
-    "details": [
-      ["Feel", "Lightweight, soft, and breathable"],
-      ["Sizes", "S, M, L"],
-      ["Fit", "Comfortable and easy"],
-      ["Wash care", "Gentle hand wash. Do not machine wash."],
-      ["Customization", "Available on request, at an additional cost."]
-    ]
-  },
-  {
-    "id": "the-corset",
-    "code": "401",
-    "name": "The Corset",
-    "kind": "Dress",
-    "short": "The dress that makes an entrance without asking for attention.",
-    "description": "A structured corset silhouette with soft, wavy organza layers, made for parties, celebrations, and nights you’ll want to remember. Designed to bring drama without feeling overdone, this piece is about effortless elegance and a statement-making shape.",
-    "fabric": "Pure organza",
     "images": [
-      "assets/products/corset/1.png",
-      "assets/products/corset/2.png",
-      "assets/products/corset/3.png",
-      "assets/products/corset/post.png"
+      "assets/products/blue-rosie/1.png",
+      "assets/products/blue-rosie/2.png"
     ],
     "details": [
-      ["Silhouette", "Structured corset"],
-      ["Detail", "Wavy organza layers"],
-      ["Sizes", "S, M"],
-      ["Wash care", "Do not machine wash"],
-      ["Customization", "Sleeves can be added at an additional cost, depending on the design."]
-    ]
-  },
-  {
-    "id": "beach-please",
-    "code": "402",
-    "name": "Beach Please",
-    "kind": "Dress",
-    "short": "Made for salty hair, sun-kissed skin, and plans that start at the beach.",
-    "description": "Beach Please is an effortless holiday dress, crafted in soft Jaipuri cotton with a flattering halter neckline. A full back keeps the look comfortable and covered, so you can look put-together without trying too hard. Perfect for beach strolls, sunset plans, and vacation brunches.",
-    "fabric": "Pure Jaipuri cotton",
-    "images": [],
-    "details": [
-      ["Neck", "Halter neck"],
-      ["Back", "Full back"],
-      ["Fit", "Easy and breezy"],
-      ["Sizes", "S, M"],
-      ["Wash care", "Machine wash"]
+      ["Color", "Teal Blue"],
+      ["Print", "Floral Digital Print"],
+      ["Neckline", "Round Neck"],
+      ["Sleeves", "Sleeveless"],
+      ["Features", "2 Front Patch Pockets"],
+      ["Fit & Flare", "Pleated Waist with A-line Silhouette"],
+      ["Length", "Midi Length"],
+      ["Sizes Available", "S"],
+      ["Care Instructions", "Machine wash, use a gentle cycle with mild detergent & dry in shade to protect fabric color."]
     ]
   }
 ]

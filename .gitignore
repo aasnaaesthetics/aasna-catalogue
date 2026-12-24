@@ -45,3 +45,16 @@ Master/*.docx
 /*.mp4
 
 netlify-update-site.json
+check-netlify-git.js
+netlify-site-check.*
+~$*
+
+# Local source material kept on disk, outside the published site
+Fray Forge/
+Images/
+JBM manufacturers/
+Manufacturer 1/
+Website Launch/
+Master/Vijayadasami Note.png
+Media/
+Stuff for the site/

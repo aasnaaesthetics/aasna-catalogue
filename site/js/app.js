@@ -24,10 +24,12 @@ const enquireUrl = (config, productName = "") => {
   return config.instagramUrl || "https://www.instagram.com/aasna_aesthetics/";
 };
 
+const photoSrc = (src) => (src ? `${src}?v=fit23` : "");
+
 async function loadData() {
   const [configRes, productsRes] = await Promise.all([
     fetch("data/config.json?v=footer1"),
-    fetch("data/products.json?v=all"),
+    fetch("data/products.json?v=price1"),
   ]);
   if (!configRes.ok || !productsRes.ok) {
     throw new Error("Could not load catalogue data");
@@ -48,7 +50,7 @@ function productTile(product, config) {
       ? ""
       : `<div class="product-price">${formatPrice(product.price, config.currency)}</div>`;
   const media = img
-    ? `<img src="${img}" alt="${product.name}" loading="lazy" />`
+    ? `<img src="${photoSrc(img)}" alt="${product.name}" loading="lazy" />`
     : `<span class="product-pending">Photo coming</span>`;
   return `
     <a class="product-tile reveal" href="product.html?id=${encodeURIComponent(product.id)}">
@@ -58,7 +60,7 @@ function productTile(product, config) {
       </div>
       <div class="product-meta">
         <h3>${product.name}</h3>
-        <p>${product.short || ""}</p>
+        ${document.body.dataset.page === "home" ? "" : `<p>${product.short || ""}</p>`}
         ${price}
       </div>
     </a>
@@ -67,29 +69,19 @@ function productTile(product, config) {
 
 const LINES = [
   {
-    id: "everyday",
-    title: "Everyday Essentials",
-    blurb: "Tops, dresses, and kurtis for ordinary days.",
-  },
-  {
-    id: "fusion",
-    title: "Fusion",
-    blurb: "Indian and western in one piece.",
+    id: "ethnic",
+    title: "Ethnic wear",
+    blurb: "Lehenga sets for festive days and celebrations.",
   },
   {
     id: "signature",
-    title: "Signature",
-    blurb: "Dresses composed with extra care, like the corset.",
+    title: "Signature wear",
+    blurb: "Dresses composed with extra care.",
   },
   {
-    id: "poshak",
-    title: "Poshak",
-    blurb: "Traditional and festive Indian designer pieces.",
-  },
-  {
-    id: "silhouette",
-    title: "Silhouette",
-    blurb: "Western designer pieces, cut to be noticed.",
+    id: "everyday",
+    title: "Everyday Aasna",
+    blurb: "Tops and dresses for ordinary days.",
   },
 ];
 
@@ -376,7 +368,7 @@ function renderStore() {
       const name = piece ? piece.name : id;
       const img = piece?.images?.[0];
       const thumb = img
-        ? `<img src="${escapeHtml(img)}" alt="" />`
+        ? `<img src="${escapeHtml(photoSrc(img))}" alt="" />`
         : `<span class="store-thumb">Photo</span>`;
       const meta = bag
         ? `${item.size ? `Size ${item.size}` : "Size on request"}${item.qty > 1 ? ` · ${item.qty}` : ""}`
@@ -410,7 +402,7 @@ function openStore(kind) {
 }
 
 function productSizes(product) {
-  const row = (product.details || []).find(([label]) => /^sizes?$/i.test(label));
+  const row = (product.details || []).find(([label]) => /size/i.test(label));
   if (!row) return [];
   return String(row[1])
     .split(/[,&]/)
@@ -435,7 +427,7 @@ function initProduct({ config, products }) {
   const product = products.find((p) => p.id === id) || products[0];
   if (!product) return;
 
-  document.title = `${product.name} — Aasna`;
+  document.title = `${product.name} | Aasna`;
   const main = document.getElementById("gallery-main");
   const thumbs = document.getElementById("gallery-thumbs");
   const title = document.getElementById("product-title");
@@ -460,7 +452,7 @@ function initProduct({ config, products }) {
       return;
     }
     imageIndex = (index + images.length) % images.length;
-    main.innerHTML = `<img src="${images[imageIndex]}" alt="${product.name}" />`;
+    main.innerHTML = `<img src="${photoSrc(images[imageIndex])}" alt="${product.name}" />`;
     thumbs.querySelectorAll("button").forEach((btn, i) => {
       const on = i === imageIndex;
       btn.classList.toggle("is-active", on);
@@ -475,7 +467,7 @@ function initProduct({ config, products }) {
     .map(
       (src, i) => `
       <button type="button" class="${i === 0 ? "is-active" : ""}" data-index="${i}" aria-label="View image ${i + 1}">
-        <img src="${src}" alt="" />
+        <img src="${photoSrc(src)}" alt="" />
       </button>`
     )
     .join("");
@@ -489,6 +481,12 @@ function initProduct({ config, products }) {
 
   title.textContent = product.name;
   lead.textContent = product.short || "";
+  const priceEl = document.getElementById("product-price");
+  if (priceEl) {
+    const hasPrice = product.price != null && product.price !== "";
+    priceEl.hidden = !hasPrice;
+    priceEl.textContent = hasPrice ? formatPrice(product.price, config.currency) : "";
+  }
   desc.textContent = product.description || "";
   fabric.textContent = product.fabric || "";
   category.textContent = product.kind || "Piece";
@@ -496,7 +494,7 @@ function initProduct({ config, products }) {
   const facts = document.getElementById("product-facts");
   if (facts) {
     facts.innerHTML = (product.details || [])
-      .filter(([label]) => !/^sizes?$/i.test(label))
+      .filter(([label]) => !/size/i.test(label))
       .map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`)
       .join("");
   }
