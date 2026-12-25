@@ -1,5 +1,5 @@
 [build]
-  publish = "coming-soon"
+  publish = "site"
   command = "echo No build step"
 
 [[headers]]
