@@ -29,7 +29,7 @@ const photoSrc = (src) => (src ? `${src}?v=fit23` : "");
 async function loadData() {
   const [configRes, productsRes] = await Promise.all([
     fetch("data/config.json?v=footer1"),
-    fetch("data/products.json?v=price1"),
+    fetch("data/products.json?v=price2"),
   ]);
   if (!configRes.ok || !productsRes.ok) {
     throw new Error("Could not load catalogue data");
