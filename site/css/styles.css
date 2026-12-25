@@ -462,7 +462,7 @@ select {
 .hero-media {
   position: absolute;
   inset: 0;
-  background: url("../assets/hero/landing.jpg") right top / cover no-repeat;
+  background: url("../assets/hero/landing.jpg?v=picnic1") 28% 40% / cover no-repeat;
 }
 
 .hero-media img {
@@ -473,7 +473,7 @@ select {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(247, 241, 236, 0.82) 0%, rgba(247, 241, 236, 0.46) 34%, rgba(247, 241, 236, 0.08) 58%, transparent 74%);
+  background: linear-gradient(90deg, rgba(247, 241, 236, 0.55) 0%, rgba(247, 241, 236, 0.18) 36%, transparent 58%);
 }
 
 .hero-content {
@@ -484,8 +484,9 @@ select {
   justify-content: center;
   align-items: flex-start;
   width: min(38rem, calc(100% - 2 * var(--gutter)));
-  margin: 0;
-  padding: clamp(2.5rem, 8vh, 5rem) clamp(1.5rem, 5vw, 4.5rem);
+  margin: 0 0 0 clamp(0.8rem, 2vw, 1.6rem);
+  padding: clamp(1.6rem, 4vh, 2.4rem) clamp(1.4rem, 3vw, 2.2rem);
+  background: rgba(247, 241, 236, 0.86);
   animation: fade-up 1s 0.2s var(--ease) both;
 }
 
@@ -503,6 +504,7 @@ select {
   letter-spacing: 0.01em;
   white-space: normal;
   color: var(--wine);
+  text-shadow: 0 1px 16px rgba(247, 241, 236, 0.95);
   animation: fade-up 1.1s 0.25s var(--ease) both;
 }
 
@@ -511,8 +513,9 @@ select {
   font-family: var(--font-body);
   font-size: clamp(0.95rem, 2vw, 1.08rem);
   letter-spacing: 0.06em;
-  color: var(--muted);
+  color: var(--wine);
   max-width: 28rem;
+  text-shadow: 0 1px 12px rgba(247, 241, 236, 0.95);
 }
 
 .hero .btn-primary {
@@ -1878,7 +1881,7 @@ select {
     inset: auto;
     width: 100%;
     aspect-ratio: 16 / 9;
-    background-position: right top;
+    background-position: center 42%;
   }
 
   .hero-media::after {
@@ -1887,7 +1890,9 @@ select {
 
   .hero-content {
     width: 100%;
+    margin: 0;
     padding: 1.6rem var(--gutter) 1.8rem;
+    background: transparent;
   }
 }
 
